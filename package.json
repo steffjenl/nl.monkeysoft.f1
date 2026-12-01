@@ -11,7 +11,7 @@
     "validate": "homey app validate --level publish"
   },
   "dependencies": {
-    "@microsoft/signalr": "^10.0.0",
+    "@microsoft/signalr": "^11.0.0",
     "ws": "^8.20.0"
   },
   "devDependencies": {
